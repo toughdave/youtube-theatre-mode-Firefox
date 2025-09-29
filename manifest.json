@@ -1,0 +1,17 @@
+{
+  "manifest_version": 2,
+  "name": "YouTube Auto-Theatre Mode",
+  "version": "1.0",
+  "description": "Always start YouTube videos in theatre mode.",
+  "permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/watch*"],
+      "js": ["theatre.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "notes": {
+    "mozillaFirefox": "Use this code for Mozilla Firefox"
+  }
+}
